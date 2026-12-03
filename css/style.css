@@ -43,3 +43,8 @@ h1,h2,h3,p{margin-top:0}h1,h2,h3{font-family:'Space Grotesk',sans-serif}h1{font-
 .auth-note{margin-top:16px;font-size:10px}
 @media(max-width:760px){.home-gallery{min-height:260px}.home-gallery-caption{max-width:90%;padding:24px}.gallery-grid,.admin-gallery-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:430px){.home-gallery{min-height:240px}.home-gallery-caption{max-width:100%;padding:19px}.home-gallery-caption h2{font-size:21px}.empty-gallery{align-items:flex-start;flex-direction:column;padding:21px}.gallery-grid,.admin-gallery-grid{grid-template-columns:1fr}}
+.brand-logo{width:42px;height:46px;object-fit:contain;flex:none;border-radius:6px}
+.admin-topbar-brand{display:flex;align-items:center;gap:14px;min-width:0}
+.admin-brand-logo{width:38px;height:42px;display:block;flex:none}
+.admin-brand-logo img{display:block;width:100%;height:100%;object-fit:contain;border-radius:5px}
+@media(max-width:430px){.admin-topbar-brand{gap:8px}.admin-brand-logo{width:30px;height:34px}.admin-page .topbar{padding:0 12px}}
