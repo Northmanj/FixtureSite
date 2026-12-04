@@ -34,13 +34,15 @@ Open `admin.html` directly and sign in with an administrator account. The seeded
 - Fixtures and results page with pool/status filters
 - Standings page
 - Public matchday gallery and home-page carousel linked to fixtures
+- Public team directory and team profiles with player, substitute, coach and assistant-coach rosters
 
 ### Admin
 - Demo login and logout
 - Create, edit and delete administrator accounts with Super Admin, Administrator, Manager and Scorekeeper roles
-- Super Admins and Administrators manage all sections; Managers manage pools, teams, participants, fixtures and gallery images; Scorekeepers can enter results
+- Super Admins and Administrators manage all sections; Managers manage pools, teams and squads, participants, fixtures and gallery images; Scorekeepers can enter results
 - Create, edit and delete pools
 - Create, edit and delete teams
+- Add team photos and manage each team's players, substitutes, coaches and assistant coaches, including optional portraits, shirt numbers, positions and short profiles
 - Register teams in one or more pools
 - Create, edit and delete participants, including optional email/phone details and registration in one or more pools
 - Create, edit and delete fixtures
@@ -61,7 +63,7 @@ All application data is stored in browser LocalStorage under:
 
 `touchline_football_pools_v1`
 
-The signed-in account ID is stored in sessionStorage and ends when the browser session ends. Gallery images are resized and stored in LocalStorage with the other data, so browser storage limits apply. Clearing browser site data will remove the prototype's saved records. Use **Admin → Settings → Export backup** to download a JSON copy.
+The signed-in account ID is stored in sessionStorage and ends when the browser session ends. Gallery, team and member images can be uploaded at any file size and are resized before being stored in LocalStorage. The browser's total storage quota still applies. Clearing browser site data will remove the prototype's saved records. Use **Admin → Settings → Export backup** to download a JSON copy.
 Optional participant email addresses and phone numbers are stored in the same LocalStorage data and are not encrypted; use only test data in this prototype.
 
 ## Important security and deployment notes
