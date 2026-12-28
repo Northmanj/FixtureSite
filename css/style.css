@@ -86,6 +86,7 @@ h1,h2,h3,p{margin-top:0}h1,h2,h3{font-family:'Space Grotesk',sans-serif}h1{font-
 .member-form-preview{width:100px;height:100px;border-radius:50%}
 .inline-check{display:flex;align-items:center;gap:8px}
 .inline-check input{width:auto}
+.live-label{color:#ff6b6b;font-weight:700;letter-spacing:.5px}
 @media(max-width:1050px){.team-directory{grid-template-columns:repeat(2,minmax(0,1fr))}.member-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:760px){.team-directory{grid-template-columns:repeat(2,minmax(0,1fr))}.member-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.public-team-hero{min-height:250px}.public-team-hero-copy{padding:22px}}
 @media(max-width:430px){.team-directory,.member-grid{grid-template-columns:1fr}.public-team-card>img,.public-team-placeholder{height:200px}.public-team-hero-copy h1{font-size:27px}.member-card>img,.member-placeholder{height:240px}.squad-admin-card{padding:14px}.squad-admin-card .panel-head{align-items:flex-start}}
